@@ -30,7 +30,8 @@ use lightcraft_raw::{
 /// states, for every make (#778).
 /// 4: a tone curve from black-and-white camera JPEGs (#577).
 /// 5: dark JPEG luminance pairs for the camera toe (#1307).
-pub const LOOK_VERSION: u32 = 5;
+/// 6: CR3 white level at the sensor's saturation point, not ColorData's lower one (EOS RP, R100): fewer clipped pairs.
+pub const LOOK_VERSION: u32 = 6;
 
 #[derive(Clone, Debug)]
 pub(crate) struct CameraLook {
